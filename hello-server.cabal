@@ -1,0 +1,20 @@
+cabal-version:      3.0
+name:               hello-server
+version:            0.1.0.0
+synopsis:           Hello World web server in Haskell
+license:            MIT
+license-file:       LICENSE
+author:             DemonQilin
+maintainer:         velezloaizaesteban9012015@gmail.com
+build-type:         Simple
+
+executable hello-server
+    main-is:          Main.hs
+    hs-source-dirs:   app
+    default-language: GHC2021
+    ghc-options:      -threaded
+    build-depends:
+        base       ^>=4.18,
+        warp       ^>=3.4,
+        wai        ^>=3.2,
+        http-types ^>=0.12
